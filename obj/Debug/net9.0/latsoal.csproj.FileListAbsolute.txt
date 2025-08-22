@@ -1,0 +1,14 @@
+C:\Visual Code\C#\Kelas11\latihan6\latsoal\bin\Debug\net9.0\latsoal.exe
+C:\Visual Code\C#\Kelas11\latihan6\latsoal\bin\Debug\net9.0\latsoal.deps.json
+C:\Visual Code\C#\Kelas11\latihan6\latsoal\bin\Debug\net9.0\latsoal.runtimeconfig.json
+C:\Visual Code\C#\Kelas11\latihan6\latsoal\bin\Debug\net9.0\latsoal.dll
+C:\Visual Code\C#\Kelas11\latihan6\latsoal\bin\Debug\net9.0\latsoal.pdb
+C:\Visual Code\C#\Kelas11\latihan6\latsoal\obj\Debug\net9.0\latsoal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Visual Code\C#\Kelas11\latihan6\latsoal\obj\Debug\net9.0\latsoal.AssemblyInfoInputs.cache
+C:\Visual Code\C#\Kelas11\latihan6\latsoal\obj\Debug\net9.0\latsoal.AssemblyInfo.cs
+C:\Visual Code\C#\Kelas11\latihan6\latsoal\obj\Debug\net9.0\latsoal.csproj.CoreCompileInputs.cache
+C:\Visual Code\C#\Kelas11\latihan6\latsoal\obj\Debug\net9.0\latsoal.dll
+C:\Visual Code\C#\Kelas11\latihan6\latsoal\obj\Debug\net9.0\refint\latsoal.dll
+C:\Visual Code\C#\Kelas11\latihan6\latsoal\obj\Debug\net9.0\latsoal.pdb
+C:\Visual Code\C#\Kelas11\latihan6\latsoal\obj\Debug\net9.0\latsoal.genruntimeconfig.cache
+C:\Visual Code\C#\Kelas11\latihan6\latsoal\obj\Debug\net9.0\ref\latsoal.dll
