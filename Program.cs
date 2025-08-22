@@ -24,7 +24,7 @@ class Biodata{
 class Program{
     static void Main(string[] args){
         Biodata biodata = new Biodata();
-        // Input data
+        // Input dataa
         Console.WriteLine("=== Ubah Data Biodata ===");
         Console.WriteLine("Masukkan data baru:");
         Console.Write("Nama: ");
