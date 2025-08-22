@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("latsoal")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+92d71741c03abdecb50014652e6fd7c40debc63f")]
 [assembly: System.Reflection.AssemblyProductAttribute("latsoal")]
 [assembly: System.Reflection.AssemblyTitleAttribute("latsoal")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
